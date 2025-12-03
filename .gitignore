@@ -1,0 +1,104 @@
+# ===========================
+# Data Files (Large files - not tracked)
+# ===========================
+data/raw/*.csv
+data/raw/*.json
+data/raw/*.xlsx
+
+# ===========================
+# FAISS Index (Generated - not tracked)
+# ===========================
+data/index/
+data/index_small/
+*.faiss
+
+# ===========================
+# Database (Generated - not tracked)
+# ===========================
+data/*.db
+*.db
+*.sqlite
+*.sqlite3
+
+# ===========================
+# Environment Variables (Contains secrets)
+# ===========================
+.env
+.env.local
+.env.production
+
+# ===========================
+# Python
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ===========================
+# Virtual Environment
+# ===========================
+venv/
+env/
+ENV/
+.venv/
+
+# ===========================
+# IDE / Editor
+# ===========================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# ===========================
+# Jupyter Notebooks
+# ===========================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ===========================
+# Logs
+# ===========================
+*.log
+logs/
+
+# ===========================
+# OS Files
+# ===========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===========================
+# Cache
+# ===========================
+.cache/
+*.cache
+.pytest_cache/
+.mypy_cache/
+
+# ===========================
+# Model Cache (Sentence Transformers)
+# ===========================
+.sentence_transformers/
