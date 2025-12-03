@@ -23,7 +23,6 @@ data/*.db
 # ===========================
 # Environment Variables (Contains secrets)
 # ===========================
-.env
 .env.local
 .env.production
 
